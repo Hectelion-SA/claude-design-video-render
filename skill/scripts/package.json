@@ -1,0 +1,17 @@
+{
+  "name": "design-video-render",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Render a Claude Design HTML/React video export into a real MP4.",
+  "scripts": {
+    "build": "node build.js",
+    "render": "node render.js",
+    "encode": "node encode.js",
+    "all": "node build.js && node render.js && node encode.js"
+  },
+  "dependencies": {
+    "puppeteer": "^23.0.0",
+    "ffmpeg-static": "^5.2.0",
+    "@babel/standalone": "^7.0.0"
+  }
+}
